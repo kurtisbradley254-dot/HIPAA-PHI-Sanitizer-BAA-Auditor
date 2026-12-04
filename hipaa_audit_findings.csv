@@ -1,0 +1,4 @@
+vendor_or_workflow,hipaa_citation,hitrust_domain,encryption_at_rest_transit,baa_signed_and_scoped,breach_notification_sla_ok,compliance_status,confidence_score,compliance_decision,privacy_officer_note
+CloudRad Imaging AI SaaS,45 CFR 164.504(e) BAA,Third-Party Assurance,True,True,True,COMPLIANT,1.0,APPROVE_VENDOR,
+QuickScribe Ambient Clinical Notes App,45 CFR 164.504(e) BAA,Third-Party Assurance,True,False,False,CRITICAL_NON_COMPLIANT,1.0,BLOCK_PHI_ACCESS,
+MediSync Appointment Reminder SMS Gateway,45 CFR 164.316(b)(2)(i) Documentation Retention,Access Control,False,True,False,PARTIAL_GAP,0.9,BLOCK_PHI_ACCESS,Extend audit log retention from 30 days to 6 years per 45 CFR 164.316
