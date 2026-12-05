@@ -21,4 +21,9 @@ Built an automated HIPAA vendor and workflow auditing pipeline that redacts Safe
 * `HIPAA_PHI_Sanitizer_BAA_Auditor.ipynb` — Full interactive Google Colab HIPAA auditing pipeline.
 * `hipaa_approved_vendors.csv` — Vendors verified with signed BAAs, AES-256/TLS encryption, and compliant breach SLAs.
 * `hipaa_audit_findings.csv` — Complete regulatory audit log mapping findings to CFR citations, HITRUST domains, and Privacy Officer remediation notes.
-* # HIPAA-PHI-Sanitizer-BAA-Auditor
+## 4. Key Findings, Reasoning & Recommendations
+* **Finding 1 (Missing Business Associate Agreement):** `QuickScribe Ambient Clinical Notes App` handles clinical audio/ePHI but refuses to execute a HIPAA BAA (`CRITICAL_NON_COMPLIANT`, `45 CFR § 164.504(e)`).
+  * **Reasoning & Recommendation:** Enforced an immediate `BLOCK_PHI_ACCESS` hard stop; recommended halting clinical pilot onboarding until a signed BAA and breach notification SLA are executed.
+* **Finding 2 (Audit Log Retention Gap):** `MediSync Appointment Reminder SMS Gateway` had an active BAA and minimum-necessary payload filtering, but retained audit logs for only 30 days (`PARTIAL_GAP`, `45 CFR § 164.316(b)(2)(i)`).
+  * **Reasoning & Action:** Placed on `CONDITIONAL_REMEDIATION` with a mandatory Privacy Officer directive to extend audit documentation retention from 30 days to 6 years.
+  * 
